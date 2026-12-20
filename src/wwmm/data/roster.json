@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "game_version": "3.8",
+  "game_version": "4.0",
   "source": {
     "repo": "Arikatsu/WutheringWaves_Data",
-    "branch": "3.8",
-    "commit": "a96f6c6e87717d528a340de37374d9fc5a5ba563",
-    "committed_at": "2026-11-12T02:56:18Z"
+    "branch": "4.0",
+    "commit": "67c64eb2590daea35abc80145f64f98f9673a5e4",
+    "committed_at": "2026-12-20T13:05:06Z"
   },
   "characters": [
     {
@@ -378,6 +378,24 @@
         "jr"
       ],
       "folder": "jingran",
+      "special": false
+    },
+    {
+      "slug": "anna",
+      "name_zh": "安娜",
+      "name_en": "Anna",
+      "elements": [
+        "热熔"
+      ],
+      "pinyin": "anna",
+      "initials": "an",
+      "aliases": [
+        "安娜",
+        "Anna",
+        "anna",
+        "an"
+      ],
+      "folder": "anna",
       "special": false
     },
     {
@@ -973,6 +991,25 @@
         "ll"
       ],
       "folder": "lily",
+      "special": false
+    },
+    {
+      "slug": "lucielle",
+      "name_zh": "露希尔",
+      "name_en": "Lucielle",
+      "elements": [
+        "衍射"
+      ],
+      "pinyin": "luxier",
+      "initials": "lxe",
+      "aliases": [
+        "露希尔",
+        "Lucielle",
+        "lucielle",
+        "luxier",
+        "lxe"
+      ],
+      "folder": "lucielle",
       "special": false
     },
     {
